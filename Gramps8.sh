@@ -6,9 +6,9 @@ export VERSION=8
 # Change where zips are found
 export DOWNLOADS="/home/yottzumm/Downloads"
 export X3DJSONLD="/home/yottzumm/X3DJSONLD/src/main"
-export CASTLE_VIEWER="/home/yottzumm/Downloads/castle-model-viewer/castle-model-viewer"
-export CASTLE_CONVERTER="/home/yottzumm/Downloads/castle-model-viewer/castle-model-converter"
-export JSHUMANOIDS="C:/Users/jcarl/JSHumanoids/"
+export CASTLE_VIEWER="/home/yottzumm/castle-model-viewer/castle-model-viewer"
+export CASTLE_CONVERTER="/home/yottzumm/castle-model-viewer/castle-model-converter"
+export JSHUMANOIDS="/home/yottzumm/JSHumanoids/"
 export NODE=node
 
 

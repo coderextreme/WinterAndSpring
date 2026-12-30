@@ -4,10 +4,10 @@ export IFS=$'\n\t'
 
 export VERSION=8
 # Change where zips are found
-export DOWNLOADS="C:/Users/jcarl/Downloads"
-export X3DJSONLD="C:/Users/jcarl/X3DJSONLD/src/main"
-export VIEW3DSCENE="C:/Users/jcarl/Downloads/castle-model-viewer-5.3.0-win64-x86_64/castle-model-viewer"
-export JSHUMANOIDS="C:/Users/jcarl/JSHumanoids/"
+export DOWNLOADS="/home/yottzumm/Downloads"
+export X3DJSONLD="/home/yottzumm/X3DJSONLD/src/main"
+export VIEW3DSCENE="/home/yottzumm/castle-model-viewer"
+export JSHUMANOIDS="/home/yottzumm/JSHumanoids/"
 
 # zip is copyed to input folder, then unpacked
 #export ZIPNAME="lily RV6_IPOSE.zip"
